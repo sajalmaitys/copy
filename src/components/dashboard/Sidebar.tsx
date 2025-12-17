@@ -77,7 +77,7 @@ const Sidebar = () => {
             <AvatarFallback>PS</AvatarFallback>
           </Avatar>
           <div>
-            <p className="text-sm font-medium">Pritam Sensei</p>
+            <p className="text-sm font-medium">sajal Sensei</p>
             <p className="text-xs text-muted-foreground">Admin</p>
           </div>
         </div>
